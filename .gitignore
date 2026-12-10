@@ -13,3 +13,8 @@ Thumbs.db
 .claude/telemetry/
 .claude/file-history/
 .claude/backups/
+
+# cópias de conflito do Google Drive
+* [0-9]/
+* [0-9].*
+.DS_Store

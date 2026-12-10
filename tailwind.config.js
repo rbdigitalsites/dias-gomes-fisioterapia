@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ["./*.html", "./blog/*.html", "./fisioterapia-domiciliar/*.html"],
+  content: ["./*.html", "./blog/*.html", "./fisioterapia-domiciliar/*.html", "./servicos/*.html"],
   theme: {
     extend: {
       colors: {
