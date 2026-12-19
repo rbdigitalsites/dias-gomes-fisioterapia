@@ -285,8 +285,8 @@ document.getElementById('ano').textContent = new Date().getFullYear();
   function ajustar() {
     topo.classList.toggle('visivel', window.scrollY > 600);
     var aviso = document.getElementById('aviso-cookies') || document.querySelector('.aviso-cookies'), base = 20;
-    if (aviso && aviso.offsetParent !== null) {
-      var r = aviso.getBoundingClientRect();
+    var r = aviso && aviso.isConnected ? aviso.getBoundingClientRect() : null;
+    if (r && r.height > 0 && getComputedStyle(aviso).display !== 'none') {
       if (r.right > window.innerWidth - 90 && r.top < window.innerHeight) base = Math.max(20, window.innerHeight - r.top + 12);
     }
     caixa.style.bottom = base + 'px';
